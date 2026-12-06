@@ -1,0 +1,28 @@
+#+title:      1c (Religion): Advent
+#+date:       [2026-12-03 Do 11:04]
+#+filetags:   :1c:religion:unterricht:weihnachten:
+#+identifier: 20261203T110422
+#+CATEGORY: 1c
+
+* Advent :noexport:
+<2026-12-03 11:40-12:30>
+- Klasse: 1c | Fach: Religion (50 Min.)
+
+* Zielsetzung / Kernbotschaft :noexport:
+- Die Schülerinnen und Schüler ...
+
+* Stundenverlauf (50 Min.) :noexport:
+| Zeit | Phase                     | Inhalt / Impuls    | Material / Sozialform |
+|------+---------------------------+--------------------+-----------------------|
+| 3'   | Gebet                     | Zeit der Stille od |                       |
+|      |                           | Vater Unser?       |                       |
+| 7'   | Hinführung / Wiederholung | Kirchenjahr        | Buch / Video          |
+| 25'  | Erarbeitung               | Weihnachtsfeste    | Buch                  |
+| 15'  | Festigung / Hefteintrag   | Übungsteil Buch    | Buch                  |
+
+* Tafelbild / Hefteintrag
+
+Im Religionsbuch S. den Übungsteil ausfüllen / wiederholen
+
+* Reflexion & Notizen für nächste Stunde :noexport:
+- [ ] 

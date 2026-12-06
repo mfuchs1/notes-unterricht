@@ -1,0 +1,31 @@
+#+title:      Klasse 1c
+#+date:       [2026-12-04 Fr 08:23]
+#+filetags:   :1c:moc:
+#+identifier: 20261204T082303
+
+
+[[file:~/Documents/org/20240717T163657--agenda__project.org::*Beten / Lesen 20:00-21:00][Beten / Lesen 20:00-21:00]]
+
+
+* Leitfragen & Überblick
+- Worum geht es in diesem Themenfeld?
+- Was sind die wichtigsten Kernkonzepte?
+
+* Eigene Zettel & Konzepte
+#+BEGIN: denote-links :regexp "_1c" :exclude-regexp "_\\(biblio\\|journal\\|moc\\)" :sort-by-component title :reverse-sort nil :id-only nil
+- [[denote:20261203T110422][1c (Religion): Advent]]
+- [[denote:20261203T110422][1c-religion-advent]]
+- [[denote:20261203T110422][1c-religion-advent]]
+#+END:
+
+* Literatur & Quellen zum Thema
+#+BEGIN: denote-links :regexp "_1c.*_biblio\\|_biblio.*_1c" :sort-by-component title :reverse-sort nil :id-only nil
+#+END:
+
+* Rückverweise (Backlinks auf diese MOC)
+#+BEGIN: denote-backlinks :sort-by-component title :reverse-sort nil :id-only nil :this-heading-only nil
+
+#+END:
+
+* Offene Gedanken & Nächste Schritte
+- [ ] Welcher Teilbereich fehlt noch?

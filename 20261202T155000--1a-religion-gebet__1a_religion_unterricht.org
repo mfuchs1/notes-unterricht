@@ -1,0 +1,26 @@
+#+title:      1a (Religion): Gebet
+#+date:       [2026-12-02 Mi 15:50]
+#+filetags:   :1a:religion:unterricht:
+#+identifier: 20261202T155000
+
+* Rahmenbedingungen
+- Datum: <2026-12-02>
+- Klasse: 1a
+- Fach: Religion (50 Min.)
+
+* Zielsetzung / Kernbotschaft
+- Die Schülerinnen und Schüler ...
+
+* Stundenverlauf (50 Min.)
+| Zeit | Phase                     | Inhalt / Impuls | Material / Sozialform |
+|------+---------------------------+-----------------+-----------------------|
+| 3'   | Gebet                     | Vater Unser     | Kerze                 |
+| 7'   | Hinführung / Wiederholung | Gespräch        |                       |
+| 25'  | Erarbeitung               | Mt 6 (VU) lesen | Bibel                 |
+| 15'  | Festigung / Hefteintrag   | Eine Seite im   |                       |
+|      |                           | Heft gestalten  | Heft                  |
+
+* Tafelbild / Hefteintrag
+
+* Reflexion & Notizen für nächste Stunde
+- [ ] 

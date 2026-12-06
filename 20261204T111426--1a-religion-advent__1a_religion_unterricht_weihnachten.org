@@ -1,0 +1,46 @@
+#+title:      1a (Religion): Advent
+#+date:       [2026-12-04 Fr 11:14]
+#+filetags:   :1a:religion:unterricht:weihnachten:
+#+identifier: 20261204T111426
+
+
+[[denote:20261204T111308][Klasse 1a]]
+
+#+CATEGORY: 1a
+
+* Advent :noexport:
+<2026-12-04 11:40-12:30>
+- Klasse: 1a | Fach: Religion (50 Min.)
+
+* Zielsetzung / Kernbotschaft :noexport:
+- Die Schülerinnen und Schüler ...
+
+* Stundenverlauf (50 Min.) :noexport:
+| Zeit | Phase                     | Inhalt / Impuls | Material / Sozialform |
+|------+---------------------------+-----------------+-----------------------|
+| 3'   | Gebet                     |                 |                       |
+| 7'   | Hinführung / Wiederholung |                 |                       |
+| 25'  | Erarbeitung               |                 |                       |
+| 15'  | Festigung / Hefteintrag   |                 |                       |
+
+* Tafelbild / Hefteintrag
+
+Gemeinsam Bibeltexte zum Advent lesen:
+- Lk 1 (Verkündigung)
+- Mt 1
+- Jesaja 7
+- Jesaja 11
+- Jesaja 63,16b–17.19b; 64,2b–7 (1. Adventsonntag)
+- Jesaja 40,1–5.9–11 (2. Adventsonntag)
+- Jesaja 61,1–2a.10–11 (3. Adventsonntag)
+- 2. Samuel 7,1–5.8b–12.14a.1 (4. Adventsonntag)
+- Jesaja 9,1–6 
+- Jesaja 45,8
+- Jesaja 55,6–9
+- Maleachi 3,1–4
+
+Videos von kathmedia / deutsch
+- Advent
+
+* Reflexion & Notizen für nächste Stunde :noexport:
+- [ ] 
