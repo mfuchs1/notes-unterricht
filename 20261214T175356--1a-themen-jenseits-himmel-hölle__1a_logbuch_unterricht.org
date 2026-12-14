@@ -2,7 +2,6 @@
 #+date:       [2026-12-14 Mo 17:53]
 #+filetags:   :1a:logbuch:unterricht:
 #+identifier: 20261214T175356
-
 #+KLASSE: 1a
 #+STIMMUNG: lebhaft
 #+SCHUELERFRAGEN: Wer kommt in die Hölle?
