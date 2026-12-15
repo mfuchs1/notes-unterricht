@@ -1,4 +1,4 @@
-#+title:      1a - Das wichtigste Gebot Nächstenliebe Feindesliebe
+#+title:      1a - Nächstenliebe Feindesliebe
 #+date:       [2026-12-15 Di 10:52]
 #+filetags:   :1a:logbuch:unterricht:
 #+identifier: 20261215T105254
