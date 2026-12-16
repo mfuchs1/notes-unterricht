@@ -1,0 +1,27 @@
+#+title: Unterrichtsplanung 3. Klasse: Varenka Teil 2 (Freitag)
+#+date: [2026-12-16 Wed 10:05]
+#+filetags: :3klasse:planung:unterricht:varenka:weihnachten:
+#+identifier: 20261216T100500
+#+KLASSE: 3. Klasse
+#+THEMA: Weihnachtsgeschichte Varenka – Teil 2 (Perspektivwechsel & Zivilcourage)
+
+* Stunde 2 (Freitag, 18.12.2026): Das Schnee-Wunder (Angepasst für 3. Klasse)
+** Zielsetzung
+- Altersgerechte Vertiefung von /„Varenka“/ (Bernadette Watts) ohne „Kindergarten-Gefühl“.
+- Ruhige, konzentrierte Einzelarbeit durch Wahlfreiheit zwischen Perspektivwechsel und Übertragung auf heute.
+
+** Ablauf (50 Minuten)
+- *0–15 Min. | Vorlesen & Bilder zeigen:* Zweiten Teil von /„Varenka“/ ruhig bis zum Ende vorlesen (Varenkas Gebet, der dichte Schneefall, der die Hütte vor den Soldaten verbirgt, und das gemeinsame Weihnachtsfest). Illustrationen herumzeigen.
+- *15–45 Min. | Ruhige Einzelarbeit:* Kontrastzeichnung und gewählte Schreibaufgabe (Option A oder B) im Heft.
+- *45–50 Min. | Abschluss:* Freiwilliges Vorlesen einzelner Texte (ohne Zwang), Mitarbeit im Heft abhaken.
+
+** Tafelbild / Arbeitsauftrag (3. Klasse)
+#+begin_quote
+*Weihnachtsgeschichte: „Varenka“ – Teil 2*
+
+1. *Gestalte im Heft* eine wirkungsvolle Kontrastzeichnung zur Geschichte (nur mit Bleistift, Fineliner und *einer* Leuchtfarbe wie Gelb/Gold für das Licht im Fenster oder den Schnee).
+
+2. *Wähle EINE der beiden Schreibaufgaben (mindestens 5–6 Sätze):*
+   - *Option A (Perspektivwechsel):* Schreibe einen kurzen Tagebucheintrag aus der Sicht des Malers Peter oder der alten Frau, nachdem der Schneesturm die Hütte vor den Soldaten verborgen hat. Was geht ihnen durch den Kopf?
+   - *Option B (Übertragung auf heute):* Varenka riskiert alles, um Fremde zu schützen. Was bedeutet „Zivilcourage“ und „Schutz für Schwächere“ heute in unserem Alltag (in der Schule, im Netz, in der Gesellschaft)? Nenne 3 konkrete Beispiele.
+#+end_quote
