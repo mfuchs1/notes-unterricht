@@ -1,0 +1,61 @@
+#+title: Unterrichtsplanung: Weihnachtsgeschichte Varenka (3 Stunden)
+#+date: [2026-12-15 Tue 19:08]
+#+filetags: :unterricht:planung:weihnachten:varenka:1a:
+#+identifier: 20261215T190800
+#+KLASSE: 1a
+#+THEMA: Weihnachtsgeschichte Varenka (Bernadette Watts)
+
+* Gesamtübersicht (3 Stunden vor den Weihnachtsferien)
+- *Ziel:* Ruhiger, kreativer und lehrplankonformer Jahresabschluss ohne offene Provokationsflächen.
+- *Material:* Bilderbuch /„Varenka“/ (Bernadette Watts), Religionsheft, Buntstifte, Notfall-Set (liniertes Papier, Zeichenblätter, Leihstifte).
+
+* Stunde 1 (Mittwoch, 16.12.2026): Die Hütte im Wald (Teil 1)
+** Ablauf
+- *0–10 Min. | Einstieg:* Freundliche, gelassene Begrüßung. Vorlesen der ersten Hälfte von /„Varenka“/ (bis zu dem Moment, als die Gäste bei ihr Zuflucht finden und draußen die Soldaten näher rücken) sowie Zeigen der Bilder.
+- *10–45 Min. | Ruhige Einzelarbeit:* Heftarbeit laut Tafelauftrag.
+- *45–50 Min. | Abschluss:* Spannungsbogen für Freitag setzen, Mitarbeit abhaken.
+
+** Tafelbild / Arbeitsauftrag (Stunde 1)
+#+begin_quote
+*Weihnachtsgeschichte: „Varenka“ (Teil 1)*
+
+1. *Zeichne* Varenkas kleine Holzhütte mitten im verschneiten Winterwald.
+2. *Schreibe* darunter in 3–4 ganzen Sätzen auf:
+   - Wer klopft an Varenkas Tür und sucht Schutz?
+   - Warum nimmt Varenka alle auf, obwohl sie selbst sehr arm ist?
+3. *Male* dein Bild sauber mit Buntstiften aus.
+
+/Zusatzaufgabe für Schnelle:/
+Überlege dir und schreibe auf: Wie geht die Geschichte wohl weiter, wenn die Soldaten näher kommen?
+#+end_quote
+
+* Stunde 2 (Freitag, 18.12.2026): Das Schnee-Wunder (Teil 2)
+** Ablauf
+- *0–15 Min. | Einstieg:* Zweiten Teil von /„Varenka“/ bis zum Ende vorlesen (Varenkas Gebet, der dichte Schneefall, der die Hütte unsichtbar macht, und das friedliche Weihnachtsfest).
+- *15–45 Min. | Ruhige Einzelarbeit:* Gestaltungs- und Schreibauftrag ins Heft.
+- *45–50 Min. | Abschluss:* Freiwilliges Vorlesen einzelner Ideen (ohne Zwang), Mitarbeit abhaken.
+
+** Tafelbild / Arbeitsauftrag (Stunde 2)
+#+begin_quote
+*Weihnachtsgeschichte: „Varenka“ (Teil 2)*
+
+1. *Zeichne* Varenkas eingeschneite Hütte nach dem Schneesturm (das Wunder von Varenka).
+2. *Schreibe* darunter in 3–4 ganzen Sätzen auf:
+   Varenka hat ihr letztes Stück Brot geteilt und Menschen beschützt. Womit kannst du heute anderen Menschen Schutz, Hilfe oder Freude schenken? Schreibe 3 konkrete Ideen auf.
+3. *Male* dein Bild sauber mit Buntstiften aus.
+#+end_quote
+
+* Stunde 3 (Mittwoch, 23.12.2026): Varenkas Weihnachtskarte (Ferienabschluss)
+** Ablauf
+- *0–10 Min. | Einstieg:* Kurzer Rückblick anhand des letzten Bildes im Buch (gemeinsame Feier am Weihnachtsabend).
+- *10–45 Min. | Kreativphase:* Gestalten einer persönlichen Weihnachtskarte mit einem Motiv aus der Geschichte (verschneite Hütte, Stern über dem Wald, Kerze am Fenster) und Schreiben eines lieben Weihnachtsgrußes für einen Menschen aus der Familie oder Nachbarschaft.
+- *45–50 Min. | Abschluss:* Ruhige Verabschiedung in die Weihnachtsferien.
+
+** Tafelbild / Arbeitsauftrag (Stunde 3)
+#+begin_quote
+*Weihnachtskarte für jemanden, der es braucht*
+
+1. *Falte* ein weißes Blatt zu einer Weihnachtskarte (oder gestalte eine Doppelseite im Heft).
+2. *Zeichne* auf die Vorderseite ein Motiv aus „Varenka“ (z. B. die verschneite Hütte, eine Kerze am Fenster oder einen Stern).
+3. *Schreibe* innen einen herzlichen Weihnachtsgruß für jemanden, dem du eine Freude machen möchtest.
+#+end_quote
