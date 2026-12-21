@@ -1,0 +1,53 @@
+#+title:      Stundenbild Menschwerdung
+#+date:       [2026-12-21 Mo 07:45]
+#+filetags:   :04:weihnachten:
+#+identifier: 20261221T074509
+
+* Basisdaten der Unterrichtseinheit
+- *Schulstufe:* 4. Klasse Mittelschule (8. Schulstufe)
+- *Zeitrahmen:* 1 Unterrichtseinheit (50 Minuten) – letzte Stunde vor den Weihnachtsferien
+- *Lehrplanbezug (AT):* Bibel & Tradition (Johannesevangelium), Menschsein & Sinnfrage, Weihnachten jenseits von Kitsch und Konsum
+- *Stundenziel:* Die Schüler*innen setzen sich kritisch mit traditionellen Krippenbildern auseinander, erschließen den theologischen Kerngedanken der Menschwerdung Gottes (Joh 1,14) und übertragen diese Botschaft auf unsere heutige Lebenswelt.
+
+* Benötigte Materialien
+- Bildimpuls 1: Klassische, romantische Krippendarstellung (z. B. alpenländische Holzkrippe mit Goldglanz)
+- Bildimpuls 2: Moderne/provokante Krippendarstellung (z. B. Krippe in einer U-Bahn-Station, vor einem Stacheldrahtzaun oder in einer zerstörten Häuserruine)
+- Bibeltext: Auszug aus dem Prolog des Johannesevangeliums (Joh 1,1–5.9–14 in der Einheitsübersetzung)
+- Arbeitsblätter / Moderationskarten & Stifte
+- Optional: Teelicht und ruhige Instrumentalmusik für den Abschluss
+
+* Detaillierter Stundenverlauf (50 Minuten)
+
+| Zeit   | Phase                   | Inhalt & Lehr-Lern-Prozess                                                                                                                                                             | Sozialform / Methode     | Material               |
+|--------+-------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+------------------------|
+| 08 Min | *1. Einstieg*           | *Kontrast-Impuls:* Zwei Bilder werden nebeneinander gezeigt: (A) Kitschige/romantische Krippe vs. (B) Krippe an einem rauen Ort heute (z. B. U-Bahn/Ruine). Blitzlicht: Was irritiert? Was berührt? | Plenum / Stummer Impuls  | Beamer / Bildkarten    |
+| 12 Min | *2. Erarbeitung I*      | *Bibeltext erschließen:* Gemeinsames Lesen von Joh 1,1–5.9–14. Vergleich zu Lukas (keine Hirten, kein Ochse/Esel). Fokus auf Vers 14: /„Und das Wort ist Fleisch geworden und hat unter uns gewohnt.“/ | Plenum / Textarbeit      | Bibel / Textblatt      |
+| 10 Min | *3. Vertiefung*         | *Begriffsklärung:* Was bedeutet „Fleisch geworden“ (nicht nur geistig, sondern verletzlich, menschlich, mittendrin) und „unter uns gewohnt“ (wörtlich: /sein Zelt aufgeschlagen/)?          | Unterrichtsgespräch     | Tafel / Flipchart      |
+| 15 Min | *4. Transfer/Reflexion* | *Gedankenexperiment:* „Wenn Jesus heute (2026) in unserer Welt geboren würde – wo würde er sein Zelt aufschlagen?“ Schüler*innen gestalten in Kleingruppen oder einzeln eine moderne Krippen-Skizze oder einen kurzen Text. | Einzel- o. Partnerarbeit | Arbeitsblatt / Karten  |
+| 05 Min | *5. Abschluss*          | *Präsentation & Ritual:* Einige Ergebnisse werden kurz geteilt. Teelicht entzünden mit kurzem Segenswunsch für die Ferien (Licht in der Dunkelheit, Joh 1,5).                               | Plenum / Ritual          | Teelicht, Streichhölzer |
+
+* Textimpuls: Prolog des Johannesevangeliums (Joh 1,1–5.9–14)
+#+BEGIN_QUOTE
+Im Anfang war das Wort und das Wort war bei Gott und das Wort war Gott. [...]
+In ihm war Leben und das Leben war das Licht der Menschen.
+Und das Licht leuchtet in der Finsternis und die Finsternis hat es nicht erfasst. [...]
+Das wahre Licht, das jeden Menschen erleuchtet, kam in die Welt.
+Er war in der Welt und die Welt ist durch ihn geworden, aber die Welt erkannte ihn nicht.
+Er kam in sein Eigentum, aber die Seinen nahmen ihn nicht auf.
+Allen aber, die ihn aufnahmen, gab er Macht, Kinder Gottes zu werden, allen, die an seinen Namen glauben [...]
+*Und das Wort ist Fleisch geworden und hat unter uns gewohnt* und wir haben seine Herrlichkeit geschaut, die Herrlichkeit des einzigen Sohnes vom Vater, voll Gnade und Wahrheit.
+#+END_QUOTE
+
+* Arbeitsauftrag für die Schüler*innen (Phase 4)
+** Aufgabenstellung: „Zelt aufschlagen – mitten unter uns“
+1. Lies dir den Satz aus dem Johannesevangelium noch einmal durch: /„Und das Wort ist Fleisch geworden und hat unter uns gewohnt.“/
+2. Überlege: Wenn Gott heute Mensch wird – nicht im romantischen Stall, sondern mitten in unserer Realität:
+   - *An welchem konkreten Ort* wäre diese Krippe heute zu finden? (z. B. Spital, Bahnhof, Krisengebiet, Handy-Bildschirm, Schulhof, Altenheim...)
+   - *Wer* stünde heute statt Hirten und Königen um das Kind herum?
+   - *Welche Botschaft* bräuchte diese Situation am dringendsten?
+3. Halte deine Gedanken in Form einer kurzen Szene, eines Social-Media-Posts, eines Gebets oder einer Skizze fest.
+
+* Didaktische Hinweise für die Lehrperson
+- *Spannungsbogen halten:* In der 8. Schulstufe lehnen viele Jugendliche kindliche Krippendarstellungen als „Kitsch“ ab. Der philosophisch-poetische Ton des Johannesprologs nimmt sie ernst und eröffnet einen intellektuellen wie existenziellen Zugang.
+- *Differenzierung (falls 2 Stunden zur Verfügung stehen):* Falls in einer Klasse doch eine zweite Stunde vorhanden ist, kann Phase 4 zu einer kreativen Projektarbeit ausgebaut werden (z. B. moderne Krippenszenen mit dem Smartphone fotografieren/inszenieren oder eine Collage aus aktuellen Zeitungsartikeln gestalten).
+
