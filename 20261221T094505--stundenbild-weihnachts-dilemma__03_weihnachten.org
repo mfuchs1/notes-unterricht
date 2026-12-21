@@ -1,0 +1,54 @@
+#+title:      Stundenbild Weihnachts-Dilemma
+#+date:       [2026-12-21 Mo 09:45]
+#+filetags:   :03:weihnachten:
+#+identifier: 20261221T094505
+
+* Basisdaten der Unterrichtseinheit
+- *Schulstufe:* 3. Klasse Mittelschule (7. Schulstufe)
+- *Zeitrahmen:* Flexibel für 1 oder 2 Unterrichtseinheiten (à 50 Minuten) vor den Weihnachtsferien
+- *Lehrplanbezug (AT):* Lebensgestaltung & Werteorientierung, Konsumkritik, Biblische Botschaft im Kontext der Gegenwart (Lk 2 / Mt 1–2)
+- *Stundenziel:* Die Schüler*innen positionieren sich begründet zu gesellschaftlichen Erwartungen rund um Weihnachten, hinterfragen Konsumzwänge kritisch und setzen die ursprüngliche Weihnachtsgeschichte in Bezug zur Lebenswelt von 2026.
+
+* Benötigte Materialien
+- 4 Positionsplakate für die Raumecken: /„Stimme voll zu“/, /„Stimme eher zu“/, /„Stimme eher nicht zu“/, /„Stimme gar nicht zu“/
+- Moderationskarten mit den Diskussions-Thesen
+- Bibeltext als Impuls für Stunde 2: Lukas 2,1–7 (oder Matthäus 1,18–25)
+- Schreibpapier, Stifte / Smartphone-Vorlagen (für Social-Media-Story)
+
+* 1. Stunde: „Vier-Ecken-Spiel“ – Wertediskussion (50 Minuten)
+/Hinweis: Funktioniert als in sich geschlossene Einzelstunde oder als Auftakt einer Doppelstunde./
+
+| Zeit   | Phase                  | Inhalt & Lehr-Lern-Prozess                                                                                                                                                                     | Sozialform / Methode     | Material              |
+|--------+------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+-----------------------|
+| 05 Min | *1. Einstieg*          | *Stummer Impuls:* Zwei Schlagworte an der Tafel: „Besinnlichkeit“ vs. „Kaufrausch“. Kurzes Blitzlicht: Welches Wort passt für euch besser zur Vorweihnachtszeit?                              | Plenum                   | Tafel / Flipchart     |
+| 05 Min | *2. Regelerklärung*    | *Aufbau Vier-Ecken-Spiel:* In den vier Raumecken hängen die Positionsschilder. Regel: Jede*r muss sich entscheiden (keine Mitte!), Zuhören ohne Unterbrechen, Meinungswechsel ist erlaubt.    | Plenum                   | 4 Positionsplakate    |
+| 28 Min | *3. Hauptphase*        | *Positionierung & Debatte:* Lehrperson liest nacheinander 4–5 Thesen vor. Schüler*innen gehen in ihre Ecke, tauschen sich kurz in der Ecke aus und begründen ihre Wahl im Plenum.             | Bewegungsspiel / Debatte | Thesenkarten          |
+| 07 Min | *4. Sicherung*         | *Zwischenfazit:* Was ist uns an Weihnachten wirklich wichtig, wenn man alles Materielle wegstreicht? Stichworte werden an der Tafel gesammelt.                                                 | Unterrichtsgespräch     | Tafel / Kreide        |
+| 05 Min | *5. Abschluss*         | *Ausblick / Ritual:* Bei nur 1 Stunde: Kurzer Segenswunsch und Abschluss. Bei 2 Stunden: Überleitung zur Schreibwerkstatt in der nächsten Stunde.                                             | Plenum                   | –                     |
+
+** Diskussions-Thesen für das Vier-Ecken-Spiel (Auswahl)
+1. /„Weihnachten ist heute nur noch ein Fest für den Handel und die Werbung.“/
+2. /„Schenken verpflichtet – wer nichts Teures schenkt, wirkt geizig.“/
+3. /„An Weihnachten spürt man besonders stark, wenn in einer Familie etwas nicht stimmt.“/
+4. /„Man muss nicht gläubig sein, um Weihnachten sinnvoll zu feiern.“/
+5. /„Ohne Geschenke und gutes Essen wäre Weihnachten für mich nur ein normaler freier Tag.“/
+
+* 2. Stunde (optional): Schreibwerkstatt „Weihnachten ungeschminkt“ (50 Minuten)
+/Hinweis: Ideal für Klassen, die noch eine zweite Stunde vor den Ferien haben./
+
+| Zeit   | Phase                  | Inhalt & Lehr-Lern-Prozess                                                                                                                                                                     | Sozialform / Methode     | Material              |
+|--------+------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+-----------------------|
+| 10 Min | *1. Einstieg*          | *Realitätscheck Bibel:* Vorlesen von Lk 2,1–7 (oder Mt 1,18–25). Fokus auf die ungeschminkte Realität: ungeplante Schwangerschaft, Behördenweg, kein Platz, Geburt unter prekären Umständen.   | Plenum / Textimpuls      | Bibel / Textblatt     |
+| 05 Min | *2. Aufgabenstellung*  | *Vorstellung der Formate:* Schüler*innen wählen eines von drei Textformaten aus der Perspektive von Maria oder Josef im Jahr 2026.                                                            | Plenum                   | Arbeitsblatt          |
+| 25 Min | *3. Schreibwerkstatt*  | *Kreatives Schreiben:* Individuelle Arbeitsphase (optional ruhige Instrumentalmusik im Hintergrund). Lehrperson berät bei Schreibblockaden.                                                  | Einzel- o. Partnerarbeit | Papier / Vorlagen     |
+| 10 Min | *4. Präsentation*      | *Freiwillige Lesung:* Freiwillige lesen ihre Texte vor oder pinnen sie an eine Pinnwand („Gallery Walk“). Wertschätzendes Feedback und Ferienwunsch.                                             | Plenum / Gallery Walk    | Pinnwand / Magnete    |
+
+** Arbeitsauftrag für die Schreibwerkstatt (Phase 3)
+Versetze dich in *Maria* oder *Josef* – aber nicht vor 2000 Jahren, sondern *heute im Jahr 2026*. Wähle *eines* der folgenden Formate:
+- *Option A: Moderner Brief / Sprachnachricht-Transkript* an eine*n beste*n Freund*in: Was geht dir gerade durch den Kopf? Wovor hast du Angst, worauf hoffst du?
+- *Option B: Poetry-Slam-Text / Rap:* Kontrastiere die glitzernde Weihnachtswerbung mit eurer echten Situation (unterwegs, abgewiesen, mitten im Chaos).
+- *Option C: Social-Media-Story (3–4 Slides):* Gestalte auf dem Blatt 3 bis 4 Handy-Screens (Bildskizze + kurzer Text/Hashtags), die zeigen, wie Maria oder Josef die Nacht in Betlehem 2026 posten würden – ehrlich und ohne Filter.
+
+* Didaktische Hinweise für die Lehrperson
+- *Moderationsrolle beim Vier-Ecken-Spiel:* In der 7. Schulstufe ist Gruppendruck ein Thema. Betone, dass gerade Minderheitenmeinungen (wenn nur 1–2 Personen in einer Ecke stehen) spannend sind, und schütze diese Schüler*innen vor Spott.
+- *Differenzierung in der Schreibwerkstatt:* Option C (Social-Media-Story) eignet sich besonders für schreibschwächere Schüler*innen, da sie über visuelle Skizzen und kurze Captions trotzdem tiefgründige Perspektiven einnehmen können.
