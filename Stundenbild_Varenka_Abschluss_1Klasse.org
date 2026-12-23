@@ -1,0 +1,56 @@
+#+TITLE: Stundenbild: „Wo Liebe ist, da ist auch Gott“ – Abschluss der Varenka-Geschichte
+#+SUBTITLE: Römisch-katholischer Religionsunterricht – 1. Klasse Mittelschule (5. Schulstufe)
+#+AUTHOR: Religionsunterricht Vorbereitung
+#+LANGUAGE: de
+#+OPTIONS: toc:nil num:nil
+
+* Basisdaten der Unterrichtseinheit
+- *Schulstufe:* 1. Klasse Mittelschule (5. Schulstufe)
+- *Zeitrahmen:* Flexibel für 1 oder 2 Unterrichtseinheiten (à 50 Minuten) vor den Weihnachtsferien
+- *Lehrplanbezug (AT):* Feste im Kirchenjahr (Advent & Weihnachten), Nächstenliebe & Teilen, Symbole des Lichts (Mt 25,40)
+- *Stundenziel:* Die Schüler*innen erfassen die Kernbotschaft der Varenka-Legende (/„Wo Liebe ist, da ist auch Gott“/), übertragen den Gedanken des Teilens auf ihren eigenen Alltag und gestalten als Zeichen der Verbundenheit eine persönliche Weihnachtskarte.
+
+* Benötigte Materialien
+- Bilderbuch / Text der Geschichte *„Varenka“* (von Bernadette, nach Leo Tolstoi)
+- Legetücher (dunkelblau/weiß für Winter und Schnee), Figuren/Symbole (Varenka, Taube, Ziegenhirte/Brot, Witwe/Kind, Soldat/Schal, Kerze)
+- Tonpapier (dunkelblau, rot oder naturbraun als Karte gefaltet), gelbes/oranges Transparentpapier (für Fenster-Karte), weiße Gelstifte/Deckweiß, Wattestäbchen, Schere & Kleber
+- Liedblatt / Audio: *„Tragt in die Welt nun ein Licht“* oder *„Wir sagen euch an den lieben Advent“* (4. Strophe)
+
+* Variante A: Durchführung in 1 Unterrichtseinheit (50 Minuten)
+/Ideal für Klassen, die vor den Ferien nur noch einmal Religion haben./
+
+| Zeit   | Phase                  | Inhalt & Lehr-Lern-Prozess                                                                                                                                                                     | Sozialform / Methode     | Material               |
+|--------+------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+------------------------|
+| 08 Min | *1. Einstieg*          | *Rückblick & Schluss der Geschichte:* Kurze Zusammenfassung der bisherigen Handlung (Varenka im verschneiten Wald, wartet auf Gott). Vorlesen des Schlusses. Blitzlicht: /Wo hat Varenka Gottes Nähe gespürt?/ | Sitzkreis / Erzählung    | Bilderbuch, Kerze      |
+| 05 Min | *2. Überleitung*       | *Botschaft sichern:* Tafelanschrieb: /„Wo Liebe ist, da ist auch Gott.“/ Impuls: Wir können wie Varenka ein Stück Licht und Wärme weitergeben – durch eine selbstgemachte Weihnachtskarte. | Unterrichtsgespräch     | Tafel / Kreide         |
+| 30 Min | *3. Gestaltung*        | *Weihnachtskarte basteln:* Schüler*innen gestalten eine *Fenster-Karte* (aufklappbares Fenster mit leuchtendem Transparentpapier) und schreiben persönliche Wünsche hinein (Textbausteine an der Tafel). | Einzelarbeit             | Tonpapier, Stifte, Kleber |
+| 07 Min | *4. Abschluss*         | *Lichtritual & Lied:* Teelicht in der Mitte anzünden, Karten kurz im Kreis betrachten (wer möchte, darf sagen, für wen die Karte ist). Gemeinsames Singen: *„Tragt in die Welt nun ein Licht“*. | Sitzkreis / Ritual       | Teelicht, Liedblatt    |
+
+* Variante B: Durchführung in 2 Unterrichtseinheiten (2 × 50 Minuten)
+/Ideal für Klassen, die noch zwei Stunden vor den Ferien haben./
+
+** 1. Stunde: Vertiefung der Geschichte & Bodenbild (50 Minuten)
+| Zeit   | Phase                  | Inhalt & Lehr-Lern-Prozess                                                                                                                                                                     | Sozialform / Methode     | Material               |
+|--------+------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+------------------------|
+| 15 Min | *1. Einstieg*          | *Geschichte abschließen:* Schluss der Varenka-Geschichte vorlesen und gemeinsam im Sitzkreis mit Tüchern, Figuren und Symbolen (Brot, Schal, Kerze) als Bodenbild nachlegen.                  | Sitzkreis / Bodenbild    | Tücher, Figuren, Symbole |
+| 15 Min | *2. Vertiefung*        | *Transfer auf den Alltag:* Gespräch im Kreis: /Was hat Varenka geteilt? Was können wir in der Klasse oder zu Hause teilen (Zeit, Hilfe, ein nettes Wort)?/ Bezug zu Mt 25,40.                  | Unterrichtsgespräch     | Bodenbild              |
+| 15 Min | *3. Vorbereitung*      | *Planung der Weihnachtskarte:* Überlegen, wer die Karte bekommen soll. Sprüche sammeln und auf einem Schmierblatt einen Entwurf (Vorderseite + Innentext) skizzieren.                         | Einzel- / Partnerarbeit | Schmierpapier, Stifte  |
+| 05 Min | *4. Abschluss*         | *Ausblick:* Kurzes Stille-Ritual bei der Kerze in der Mitte des Bodenbildes.                                                                                                                   | Sitzkreis                | Kerze                  |
+
+** 2. Stunde: Weihnachtswerkstatt – Karten gestalten (50 Minuten)
+| Zeit   | Phase                  | Inhalt & Lehr-Lern-Prozess                                                                                                                                                                     | Sozialform / Methode     | Material               |
+|--------+------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+------------------------|
+| 05 Min | *1. Einstieg*          | *Werkstatt-Start:* Material austeilen, Basteltechnik (Fenster-Karte oder Schneegestöber-Karte) kurz vorzeigen, Formulierungshilfen an der Tafel einblenden.                                    | Plenum                   | Musterkarte            |
+| 35 Min | *2. Gestaltung*        | *Kreativphase:* Schüler*innen basteln und beschriften ihre Karten (optional ruhige Weihnachtsmusik im Hintergrund). Schnelle Schüler*innen basteln zusätzlich einen Geschenkanhänger (Taube/Stern). | Einzelarbeit             | Tonpapier, Deckweiß, Deko |
+| 10 Min | *3. Abschluss*         | *Segen & Ferienwunsch:* Gemeinsames Singen (*„Wir sagen euch an den lieben Advent“*, 4. Strophe), Segenswunsch für die Kinder und ihre Familien.                                               | Sitzkreis / Ritual       | Liedblatt, Teelicht    |
+
+* Bastel-Ideen & Textbausteine für die Weihnachtskarten
+** Zwei erprobte Bastel-Varianten (passend zur Geschichte):
+1. *Die „Fenster-Karte“:* Auf der Vorderseite der gefalteten Karte ein Fenster mit Fensterläden einschneiden, sodass man sie öffnen kann. Dahinter gelbes Transparentpapier kleben und den Satz /„Wo Liebe ist, da ist auch Gott“/ hineinschreiben.
+2. *Die „Schneegestöber-Karte“:* Dunkelblaues Tonpapier als Karte falten. Mit Buntstiften Varenkas kleines Holzhaus mit einem leuchtend gelben Fenster malen. Mit einem Wattestäbchen und weißem Deckweiß Schneeflocken auftupfen.
+
+** Textbausteine für die Innenseite (Tafelbild):
+- /„Wo Liebe ist, da ist auch Gott – ich wünsche dir ein wunderschönes Weihnachtsfest!“/
+- /„Ich schicke dir ein kleines Licht für die Weihnachtszeit und freue mich, dass es dich gibt!“/
+- /„Frohe Weihnachten und ein gesegnetes neues Jahr wünscht dir ...“/
+- /„Ein kleiner Gruß voller Wärme und Freude zu Weihnachten!“/

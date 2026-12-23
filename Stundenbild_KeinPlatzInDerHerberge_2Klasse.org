@@ -1,0 +1,51 @@
+#+TITLE: Stundenbild: „Kein Platz in der Herberge“ – Heute
+#+SUBTITLE: Römisch-katholischer Religionsunterricht – 2. Klasse Mittelschule (6. Schulstufe)
+#+AUTHOR: Religionsunterricht Vorbereitung
+#+LANGUAGE: de
+#+OPTIONS: toc:nil num:nil
+
+* Basisdaten der Unterrichtseinheit
+- *Schulstufe:* 2. Klasse Mittelschule (6. Schulstufe)
+- *Zeitrahmen:* 1 Unterrichtseinheit (50 Minuten) – letzte Stunde vor den Weihnachtsferien
+- *Lehrplanbezug (AT):* Nächstenliebe & Diakonie, Biblische Botschaft im Alltag (Lk 2,1–7), Verantwortung für Mitmenschen
+- *Stundenziel:* Die Schüler*innen verknüpfen die Herbergssuche von Maria und Josef (Lk 2,7) mit heutigen Formen von Ausgrenzung, Obdachlosigkeit und Einsamkeit und setzen durch das Gestalten einer Weihnachtspost ein konkretes Zeichen der Zuwendung.
+
+* Benötigte Materialien
+- Bildimpuls oder kurzer Video-Clip zum Thema Einsamkeit im Alter bzw. Obdachlosigkeit im Winter (z. B. ein Foto einer verschlossenen Tür / einer Parkbank im Schnee oder ein kurzer Clip der Caritas)
+- Bibeltext: Lukas 2,1–7 (Einheitsübersetzung)
+- Tonpapier / Blanko-Postkarten, Buntstifte, Fineliner, Sticker oder Stern-Schablonen
+- Textbausteine für die Weihnachtspost (als Hilfestellung an der Tafel oder als Kopiervorlage)
+- Teelicht und Streichhölzer für den Abschluss
+
+* Detaillierter Stundenverlauf (50 Minuten)
+
+| Zeit   | Phase                  | Inhalt & Lehr-Lern-Prozess                                                                                                                                                                     | Sozialform / Methode     | Material              |
+|--------+------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------+-----------------------|
+| 08 Min | *1. Einstieg*          | *Bild- oder Videoimpuls:* Zeigen eines Bildes (z. B. Person allein auf einer Parkbank im Winter / verschlossene Haustür) oder eines kurzen Clips zu Einsamkeit/Obdachlosigkeit zu Weihnachten. Stummes Betrachten, danach Blitzlicht: /„Was löst dieses Bild in mir aus?“/ | Plenum / Stummer Impuls  | Beamer / Bildkarte    |
+| 10 Min | *2. Erarbeitung I*     | *Bibelvergleich (Lk 2,1–7):* Vorlesen der Weihnachtsgeschichte mit Fokus auf Vers 7: /„... weil in der Herberge kein Platz für sie war.“/ Gespräch: Warum hatten die Leute in Betlehem keinen Platz? (Stress, Angst, alles voll, kein Blick für Fremde). | Plenum / Textarbeit      | Bibel / Textblatt     |
+| 08 Min | *3. Erarbeitung II*    | *Transfer ins Heute:* Sammelrunde an der Tafel: /„Wo verschließen wir heute Türen? Wer wird in unserer Umgebung (Schule, Ort, Gesellschaft) leicht übersehen?“/ (z. B. ältere Menschen im Seniorenheim, wohnungslose Menschen in der Wärmestube, neue Mitschüler*innen). | Unterrichtsgespräch     | Tafel / Kreide        |
+| 20 Min | *4. Aktion/Gestaltung* | *Weihnachtspost gestalten:* Die Schüler*innen gestalten liebevolle Weihnachtskarten für Bewohner*innen des örtlichen Seniorenheims oder Besucher*innen der Caritas-Wärmestube. Lehrperson stellt Formulierungshilfen bereit. | Einzelarbeit             | Karten, Stifte, Textbox |
+| 04 Min | *5. Abschluss*         | *Sammeln & Ritual:* Alle fertigen Karten werden in einem Korb in der Mitte gesammelt. Teelicht wird entzündet. Kurzer Segenswunsch, dass die Karten Licht und Wärme weitertragen.          | Plenum / Ritual          | Korb, Teelicht        |
+
+* Bibelimpuls: Lukas 2,1–7
+#+BEGIN_QUOTE
+In jenen Tagen erließ Kaiser Augustus den Befehl, alle Bewohner des Reiches in Steuerlisten einzutragen. [...]
+So zog auch Josef von der Stadt Nazaret in Galiläa hinauf nach Judäa in die Stadt Davids, die Betlehem heißt; denn er war aus dem Haus und Geschlecht Davids. Er wollte sich eintragen lassen mit Maria, seiner Verlobten, die ein Kind erwartete.
+Als sie dort waren, kam für Maria die Zeit ihrer Niederkunft, und sie gebar ihren Sohn, den Erstgeborenen. Sie wickelte ihn in Windeln und legte ihn in eine Krippe, *weil in der Herberge kein Platz für sie war.*
+#+END_QUOTE
+
+* Hilfestellung für die Schüler*innen: Textbausteine für die Weihnachtspost
+/Wichtig: Die Karten sollen herzlich, respektvoll und nicht mitleidig formuliert sein. Unterschrieben wird nur mit dem Vornamen und der Klasse (z. B. „Liebe Grüße von Lena aus der 2b“)./
+
+- *Spruch-Ideen für die Vorderseite:*
+  - „Ein kleines Licht für die Weihnachtszeit“
+  - „Schön, dass es dich gibt!“
+  - „Frohe Weihnachten und ein gesegnetes neues Jahr“
+  - „Herzliche Weihnachtsgrüße aus der Mittelschule“
+- *Text-Ideen für die Innenseite:*
+  - /„Liebe*r Bewohner*in / Liebe*r Besucher*in, wir haben im Religionsunterricht an Sie gedacht und möchten Ihnen mit dieser selbst gestalteten Karte eine kleine Freude machen. Wir wünschen Ihnen frohe Weihnachten, Gesundheit und viele schöne Momente im neuen Jahr!“/
+  - /„Zu Weihnachten schicke ich Ihnen einen herzlichen Gruß und wünsche Ihnen eine ruhige, warme Zeit und alles Gute für das kommende Jahr!“/
+
+* Didaktische Hinweise für die Lehrperson
+- *Organisation der Übergabe:* Vorab kurz im örtlichen Seniorenheim oder bei der regionalen Caritas-Einrichtung nachfragen, wie viele Karten gebraucht werden – die Freude über Schülerpost ist dort erfahrungsgemäß riesig.
+- *Erweiterung bei 2 Stunden:* Falls in einer 2. Klasse zwei Stunden zur Verfügung stehen, kann in der 1. Stunde der Bibeltext szenisch erarbeitet werden (z. B. Rollenspiel „Herbergssuche heute“: verschiedene Türen klopfen und Ausreden sammeln) und die gesamte 2. Stunde als ruhige Kartenwerkstatt mit Weihnachtsmusik genutzt werden.
